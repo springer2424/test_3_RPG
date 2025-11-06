@@ -45,7 +45,7 @@ class Game:
     battle(create_player(),choose_random_monster())
     
 
-g = Game()        
+        
 
 
 
